@@ -1,20 +1,4 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/1ca5be3e-f7f9-4708-9d5c-80a8f95545ae
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Under this project, you can develop a standard e-commerce website that displays products to be sold. Users should be able to select the products they want to buy and add them to cart. Users must then be able to make payments via a secure payment gateway.
+The site would focus on selling automotive parts and accessories, like brake pads, batteries, tires, engine parts, lights, electronics, tools, and more. Customers can browse parts by make/model or general categories. Product information includes specifications, images, reviews, related/alternate parts, and availability. An intelligent search helps customers find the right parts.
+The shopping cart saves selected items persistently across sessions until checkout. Customers provide shipping and billing information and payment via integration with a payment processor like Stripe at checkout. Order confirmation emails provide order details and tracking info. Customers have an account to view order history.
+The admin interface enables product and inventory management, order processing, customer service, marketing, and sales reporting. New arrivals and promotions incentivize repeat purchases. SEO, ads, and affiliate programs expand reach. Integrations with parts suppliers, drop shippers, and logistics services enable rapid scaling while minimizing overhead.
